@@ -1,0 +1,9 @@
+rule B05_polyA_reads_in_bam:
+	input: expand("B01_STAR_solo/sample_bam/{sample}_{cb}.bam", sample=SI, cb=CBS)
+	output: "B01_STAR_solo/{sample}.polyA_reads_in_bam.stat.txt"
+	run: 
+		import subprocess
+		for i in input:
+			cmd="python3 {ScriptPath}scripts/B02_calc_polyA_ratio_of_bam.py {input} >>{output}"
+			cmd="python3 %sscripts/B02_calc_polyA_ratio_of_bam.py %s >>%s" % (ScriptPath, i, output[0])
+			subprocess.getstatusoutput(cmd)

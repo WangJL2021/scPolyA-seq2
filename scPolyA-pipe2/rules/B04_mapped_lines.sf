@@ -1,0 +1,15 @@
+rule mapped_lines:
+	input: expand("B01_STAR_solo/sample_bam/{sample}_{cb}.bam", sample=SI, cb=CBS)
+	output: "B01_STAR_solo/sample_bam/mapped_lines.stat.txt"
+	run: 
+		import pysam
+		fw=open(output[0], 'w')
+		for i in input:
+			samfile = pysam.AlignmentFile(i, "rb")
+			num=0
+			for line in samfile:
+				num+=1
+			samfile.close()
+			fw.write( i+"\t"+str(num)+"\n" )
+		fw.close()
+

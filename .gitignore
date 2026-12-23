@@ -1,0 +1,13 @@
+dustbin
+backup
+
+*.swp
+.ipynb_checkpoints/
+.snakemake/
+
+*.pdf
+*.txt
+
+# output dir
+output/*
+
