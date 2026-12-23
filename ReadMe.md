@@ -102,9 +102,9 @@ Code for generating each figure is organized in directories `Figure1/` through `
 
 # Naming styles
 
-> I like the Seurat style.
+> Better to use the Seurat style.
 
-> 函数是动作，用驼峰更醒目；变量是数据，用下划线更易读。
+> `Functions` are actions and use `CamelCase` for better visibility; `variables` are data and use `snake_case` for improved readability.
 
 - variable name: `exp_data`, `sce_obj`, `pbmc_small`, `cluster_markers`, `deg_results`
 - function name: Verb_nouns like `VlnPlot()`, `CreateSeuratObject()`, `FindVariableFeatures()`, `FilterLowQualityCells`
