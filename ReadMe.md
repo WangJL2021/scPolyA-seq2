@@ -8,7 +8,7 @@ A pipeline to generate polyA sites and a single-cell polyA site matrix from raw 
 
 
 
-**How to use scPolyA-pipe2 to perform de novo polyA site discovery and generate an APA matrix from scPolyA-seq2 data?**
+**How to use scPolyA-pipe2 to perform *de novo* polyA site discovery and generate an APA matrix from scPolyA-seq2 data?**
 
 ### 1. Download this pipeline and install the required software.
 
@@ -107,8 +107,8 @@ Code for generating each figure is organized in directories `Figure1/` through `
 > `Functions` are actions and use `CamelCase` for better visibility; `variables` are data and use `snake_case` for improved readability.
 
 - variable name: `exp_data`, `sce_obj`, `pbmc_small`, `cluster_markers`, `deg_results`
-- function name: Verb_nouns like `VlnPlot()`, `CreateSeuratObject()`, `FindVariableFeatures()`, `FilterLowQualityCells`
+- function name: VerbNouns like `VlnPlot()`, `CreateSeuratObject()`, `FindVariableFeatures()`, `FilterLowQualityCells`
 - function parameters: `min.cells = 3`, `min.features = 200`
 - get elements in a object: `sce@assays$RNA@counts`, `@` to get a inner object, `$` to get a base data type.
 - Constant: Upper Letters with type end like `K_int`
-- file names: letter, number, not blank, like `a01_plot_vln.R`
+- file names: letter, number, NO blank, like `a01_plot_vln.R`
