@@ -1,0 +1,6 @@
+v0.1 init
+v0.2 add annotation, fig1,4
+v0.3 improve readme
+v0.4 add cell barcode file
+v0.5 fix spells in ReadMe
+v0.6 update anno c07F
